@@ -1,0 +1,40 @@
+*.py[cod]
+*.pyd
+__pycache__/
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Test / coverage
+.tox/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# Logs / runtime
+*.log
+
+# Odoo / local config
+*.pot
+*.mo
+*.po~
+odoo.conf
+.odoo/
+
+# OS
+.DS_Store
